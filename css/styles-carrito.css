@@ -1,0 +1,106 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* Título */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #00f5d4; /* Neon verde-agua */
+    text-shadow: 0 0 10px rgba(0, 245, 212, 0.8);
+}
+
+/* Tabla */
+#tabla-carros {
+    width: 80%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background: #1e1e2f;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,255,255,0.2);
+}
+
+#tabla-carros thead {
+    background: #00f5d4;
+    color: #0f0f1a;
+}
+
+#tabla-carros th,
+#tabla-carros td {
+    text-align: center;
+    padding: 14px 16px;
+    font-size: 14px;
+}
+
+#tabla-carros tbody tr {
+    transition: background 0.3s ease;
+}
+
+#tabla-carros tbody tr:nth-child(even) {
+    background: #2a2a40;
+}
+
+#tabla-carros tbody tr:hover {
+    background: rgba(0, 245, 212, 0.1);
+}
+
+/* Imágenes */
+#tabla-carros img {
+    width: 60px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,255,255,0.4);
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+    background: #ff2e63;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-eliminar:hover {
+    background: #e60048;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 46, 99, 0.7);
+}
+
+/* Botón volver */
+a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 18px;
+    background: #00f5d4;
+    color: #0f0f1a;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+    background: #00c9a7;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(0, 245, 212, 0.8);
+}
